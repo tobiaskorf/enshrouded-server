@@ -45,3 +45,10 @@ config:
   # -- Number of server slots
   serverSlots: 16
   externalConfig: 0
+
+# -- Node labels for pod assignment
+nodeSelector: {}
+# -- Affinity rules for pod assignment (e.g. nodeAffinity)
+affinity: {}
+# -- Tolerations for pod assignment
+tolerations: []
